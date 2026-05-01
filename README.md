@@ -15,10 +15,10 @@ O diferencial deste conjunto de dados reside na incorporação de regras de dom�
 * **Matriz Esforço x Impacto:** Identificação de *Quick Wins* operacionais.
 * **Incerteza:** Calibrado com desvio padrão de 15% para custos e 10% para cronogramas.
 
-## 📂 Estrutura do Repositório
-* `/data`: Contém o arquivo `PPM_Dataset_SBBD2026.csv`.
-* `/scripts`: Código em Python para a geração estocástica e extração das heurísticas.
-* `requirements.txt`: Dependências necessárias (pandas, numpy, etc.).
+## 📂 Arquivos Disponíveis
+* `PPM_Dataset_SBBD2026.csv`: Dataset consolidado e rotulado.
+* `sbdd_dsw_ppm2026.py`: Script Python para a geração estocástica e extração das heurísticas.
+* `Requirements.txt`: Dependências necessárias para execução (pandas, numpy, etc.)
 
 ## ⚖️ Licença
 Este *dataset* é derivado de uma base seminal disponível publicamente e é distribuído sob a licença **MIT** para fins de pesquisa e desenvolvimento acadêmico.
